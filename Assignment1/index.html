@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Webpage | HTML and CSS Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="home">
+        <a class="logo" href="#home"><img class="images" src="https://cdn-icons-png.flaticon.com/128/4253/4253350.png" alt=""></a>
+        <div class="social-links" aria-label="Social links">
+            <a href="https://www.linkedin.com/">LinkedIn</a>
+            <a href="https://www.instagram.com/">Instagram</a>
+            <a href="https://github.com/">GitHub</a>
+        </div>
+    </header>
+
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="page-layout">
+        <aside class="sidebar">
+            <h2>About the pages</h2>
+            <p class="sidebar-intro">A few useful links and details about this page.</p>
+            <ul>
+                <li><a href="#about">About this page</a></li>
+                <li><a href="#web-development">Web development</a></li>
+                <li><a href="#design">Web design</a></li>
+                <li><a href="#technology">Technology</a></li>
+            </ul>
+            <div class="sidebar-info">
+                <h3>Welcome</h3>
+                <p> To my </p>
+                <p>Beautiful Webpage</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <section class="intro" id="about">
+                <h1>Welcome to my webpage</h1>
+                <p>This sample page brings together a header, navigation menu, sidebar, main content and footer. The three sections below introduce some basic areas of web technology.</p>
+            </section>
+
+            <section class="content-section" id="services">
+                <h2>Our Services</h2>
+                <div class="cards">
+                    <article class="content-card" id="web-development">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Laptop on a desk displaying a coding workspace">
+                        <div class="card-content">
+                            <h3>Web Development</h3>
+                            <p>Web development is the process of creating websites. HTML provides the structure, CSS styles the page, and JavaScript can add interactive features.</p>
+                        </div>
+                    </article>
+                    <article class="content-card" id="design">
+                        <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Design work laid out on a table">
+                        <div class="card-content">
+                            <h3>Web Design</h3>
+                            <p>Web design focuses on the look and layout of a website. A clear design helps visitors find information and makes a page comfortable to read.</p>
+                        </div>
+                    </article>
+                    <article class="content-card" id="technology">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="People collaborating around a computer">
+                        <div class="card-content">
+                            <h3>Technology</h3>
+                            <p>Technology helps people solve everyday problems. Learning new tools and practicing regularly are useful steps toward building digital skills.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="footer" id="contact">
+        <p><strong>My Webpage</strong></p>
+        <p>Thank you for visiting. Contact: aman@gmail.com</p>
+        <p class="copyright">&copy; 2026 My Webpage</p>
+    </footer>
+</body>
+</html>
