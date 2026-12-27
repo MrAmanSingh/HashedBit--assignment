@@ -1,0 +1,2 @@
+# HashedBit--assignment
+my assignment 
