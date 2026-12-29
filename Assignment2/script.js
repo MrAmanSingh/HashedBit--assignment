@@ -1,4 +1,4 @@
-// Question 1: Display even numbers from 1 to 100.
+
 function getEvenNumbers() {
     const evenNumbers = [];
     for (let number = 1; number <= 100; number++) {
@@ -7,7 +7,7 @@ function getEvenNumbers() {
     return evenNumbers;
 }
 
-// Question 2: Calculator using switch inside a function.
+
 function calculate(num1, num2, operator) {
     switch (operator) {
         case "+": return num1 + num2;
@@ -20,7 +20,7 @@ function calculate(num1, num2, operator) {
     }
 }
 
-// Question 3: Tax is calculated on the entire salary.
+
 function findTax(salary) {
     if (!Number.isFinite(salary) || salary < 0) {
         throw new Error("Enter a valid non-negative salary.");
@@ -38,8 +38,7 @@ function findTax(salary) {
     return { rate: taxRate, tax: salary * taxRate };
 }
 
-// Question 4: Pad the shorter number with leading zeroes.
-// Example: 6 and 34 => (0 * 3) + (6 * 4) = 24.
+
 function sumOfCorrespondingDigitProducts(n1, n2) {
     if (!Number.isSafeInteger(n1) || !Number.isSafeInteger(n2) || n1 < 0 || n2 < 0) {
         throw new Error("Enter non-negative whole numbers.");
@@ -60,7 +59,7 @@ function sumOfCorrespondingDigitProducts(n1, n2) {
     return { sum, calculation: calculations.join(" + ") };
 }
 
-// Button events connect the functions to the webpage.
+
 document.getElementById("showEvenBtn").addEventListener("click", () => {
     document.getElementById("evenResult").textContent = getEvenNumbers().join(", ");
 });
