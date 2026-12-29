@@ -1,0 +1,163 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #f4f5f8;
+    color: #252525;
+}
+
+h1 {
+    text-align: center;
+    color: #35a0d9;
+    margin-bottom: 30px;
+}
+
+.task {
+    background: white;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 1000px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.task h2 {
+    color: #be35d9;
+    margin-top: 0;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background: #9bc904;
+    color: white;
+    cursor: pointer;
+    margin: 8px 4px;
+}
+
+button:hover {
+    background: #b95e25;
+}
+
+input, select {
+    padding: 9px;
+    margin: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Q1 Dark Theme */
+
+#app {
+    padding: 20px;
+    min-height: 140px;
+    border-radius: 8px;
+}
+
+.day {
+    background-color: white;
+    color: black;
+}
+
+.night {
+    background-color: black;
+    color: gold;
+}
+
+.button_night {
+    background-color: darkblue;
+    color: white;
+}
+
+.button_day {
+    background-color: white;
+    color: black;
+    border: 1px solid #aaa;
+}
+
+/* Q2 Div Creation */
+
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.created-div {
+    background: #fff0e5;
+    border: 2px solid #d97735;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-wrap: anywhere;
+}
+
+/* Q3 Hide Show */
+
+#useless-paragraph {
+    padding: 15px;
+    background: #fff0e5;
+    border-radius: 6px;
+}
+
+/* Q4 Dynamic CSS */
+
+.dynamic-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    align-items: center;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#text-container {
+    flex: 1;
+    min-width: 250px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 30px;
+    color: black;
+    font-family: Arial;
+}
+
+.style-buttons {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#css-props {
+    background: #f1f1f1;
+    padding: 15px;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .task {
+        padding: 16px;
+    }
+}
