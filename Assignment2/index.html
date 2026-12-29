@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Assignment 2</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="brand"><span class="mark">JS</span>
+            <div>
+                <h1>JavaScript Practice</h1>
+                <p>Assignment 2 · Problem Solving</p>
+            </div>
+        </div><span class="tag">HashedBit Internship</span>
+    </header>
+    <main class="container">
+        <section class="intro">
+            <p class="eyebrow">JAVASCRIPT FUNDAMENTALS</p>
+            <h2>Practice. Test. Understand.</h2>
+            <p>Four exercises covering loops, functions, switch statements and digit operations.</p>
+        </section>
+        <section class="task">
+            <div class="heading"><span class="number">01</span>
+                <div>
+                    <h2>Even numbers from 1 to 100</h2>
+                    <p>Display every even number in the given range.</p>
+                </div>
+            </div>
+            <button id="showEvenBtn">Display even numbers</button><output id="evenResult" class="result">Click the
+                button to display the numbers.</output>
+        </section>
+        <section class="task">
+            <div class="heading"><span class="number">02</span>
+                <div>
+                    <h2>Basic calculator</h2>
+                    <p>Add, subtract, multiply or divide using switch.</p>
+                </div>
+            </div>
+            <div class="fields three">
+                <label>First number<input type="number" id="num1" step="any" placeholder="e.g. 24"></label>
+                <label>Second number<input type="number" id="num2" step="any" placeholder="e.g. 6"></label>
+                <label>Operation<select id="operation">
+                        <option value="+">Addition (+)</option>
+                        <option value="-">Subtraction (−)</option>
+                        <option value="*">Multiplication (×)</option>
+                        <option value="/">Division (÷)</option>
+                    </select></label>
+            </div>
+            <button id="calculateBtn">Calculate</button><output id="calculatorResult" class="result">Your answer will
+                appear here.</output>
+        </section>
+        <section class="task">
+            <div class="heading"><span class="number">03</span>
+                <div>
+                    <h2>Salary tax calculator</h2>
+                    <p>Calculate tax on the entire salary using the given slabs.</p>
+                </div>
+            </div>
+            <label class="single">Salary (₹)<input type="number" id="salary" min="0" step="any"
+                    placeholder="Enter annual salary"></label>
+            <button id="taxBtn">Find tax</button><output id="taxResult" class="result">Your tax calculation will appear
+                here.</output>
+            <p class="hint">Up to ₹5,00,000: 0% · Up to ₹10,00,000: 10% · Up to ₹15,00,000: 20% · Above ₹15,00,000: 30%.
+            </p>
+        </section>
+        <section class="task">
+            <div class="heading"><span class="number">04</span>
+                <div>
+                    <h2>Sum of corresponding digit products</h2>
+                    <p>Multiply corresponding digits from the right, padding the shorter number with zeros.</p>
+                </div>
+            </div>
+            <div class="fields two">
+                <label>First number<input type="number" id="digitNum1" min="0" step="1" placeholder="e.g. 6"></label>
+                <label>Second number<input type="number" id="digitNum2" min="0" step="1" placeholder="e.g. 34"></label>
+            </div>
+            <button id="digitBtn">Calculate digit products</button><output id="digitResult" class="result">Example: (0 ×
+                3) + (6 × 4) = 24.</output>
+        </section>
+    </main>
+    <footer>
+        <p>JavaScript Assignment 2</p>
+        <p>Built with HTML, CSS and JavaScript</p>
+    </footer>
+</body>
+
+</html>
