@@ -1,0 +1,117 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    color: #252525;
+    line-height: 1.6;
+}
+
+header {
+    background: #182b49;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #d5deed;
+    font-size: medium;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+.intro,
+.results-section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.intro h2,
+.results-section h2 {
+    color: #182b49;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    color: #666;
+}
+
+button {
+    background: #d97735;
+    color: white;
+    padding: 12px 20px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #b95e25;
+}
+
+#output {
+    margin-top: 20px;
+}
+
+.result-card {
+    background: #f8fafc;
+    border: 1px solid #e1e5ec;
+    border-left: 4px solid #d97735;
+    border-radius: 7px;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+
+.result-card h3 {
+    color: #182b49;
+    margin-bottom: 10px;
+}
+
+.result-card pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-family: Consolas, monospace;
+    color: #333;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    background: #182b49;
+    color: white;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 94%;
+    }
+
+    .intro,
+    .results-section {
+        padding: 17px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+}
