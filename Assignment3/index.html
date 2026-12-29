@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HashedBit | JavaScript Assignment 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="hero">
+    
+    <h1>Assignment 3</h1>
+    
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>Practice questions</h2>
+      <p>Each question includes a working example. Change the inputs and run the code to test it.</p>
+    </section>
+
+    <section class="card">
+      <span class="number">Q1</span>
+      <h2>Filter Indian states</h2>
+      <p>Remove state names that start with a vowel using <code>array.filter()</code>.</p>
+      <button onclick="runQ1()">Run example</button>
+      <pre id="out1"></pre>
+    </section>
+
+    <section class="card">
+      <span class="number">Q2</span>
+      <h2>Reverse word order</h2>
+      <p>Convert “I love my India” to “India my love I”.</p>
+      <button onclick="runQ2()">Run example</button>
+      <pre id="out2"></pre>
+    </section>
+
+    <section class="card">
+      <span class="number">Q3</span>
+      <h2>Replace letters using splice</h2>
+      <p>Convert “INDIA” to “INDONESIA” using <code>array.splice()</code>.</p>
+      <button onclick="runQ3()">Run example</button>
+      <pre id="out3"></pre>
+    </section>
+
+    <section class="card">
+      <span class="number">Q4</span>
+      <h2>Count vowels and consonants</h2>
+      <label for="q4input">Enter a string (at least 20 characters)</label>
+      <input id="q4input" value="JavaScript is fun to learn!" />
+      <button onclick="runQ4()">Count letters</button>
+      <pre id="out4"></pre>
+    </section>
+
+    <section class="card">
+      <span class="number">Q5</span>
+      <h2>Correct a word in a sentence</h2>
+      <label for="q5sentence">Sentence</label><input id="q5sentence" value="I like to lern JavaScript." />
+      <div class="two">
+        <div><label for="q5wrong">Wrong word</label><input id="q5wrong" value="lern" /></div>
+        <div><label for="q5correct">Correct word</label><input id="q5correct" value="learn" /></div>
+      </div>
+      <button onclick="runQ5()">Correct sentence</button>
+      <pre id="out5"></pre>
+    </section>
+
+    <section class="card">
+      <span class="number">Q6</span>
+      <h2>Filter numbers greater than 5</h2>
+      <p>Input: [1, 2, 3, 9, 10, 7, 5, 4, 3]</p>
+      <button onclick="runQ6()">Run filter</button>
+      <pre id="out6"></pre>
+    </section>
+
+    <section class="card">
+      <span class="number">Q7</span>
+      <h2>Student average using map and reduce</h2>
+      <button onclick="runQ7()">Calculate averages</button>
+      <pre id="out7"></pre>
+    </section>
+
+    <section class="card">
+      <span class="number">Q8</span>
+      <h2>Repeated sum of digits</h2>
+      <label for="q8input">Enter a non-negative integer</label><input id="q8input" type="number" min="0" value="456" />
+      <button onclick="runQ8()">Find single digit</button>
+      <pre id="out8"></pre>
+    </section>
+
+    <section class="card">
+      <span class="number">Q9</span>
+      <h2>Count words in a paragraph</h2>
+      <label for="q9input">Paragraph</label><textarea id="q9input"
+        rows="3">JavaScript makes webpages interactive. I am learning arrays and string methods.</textarea>
+      <button onclick="runQ9()">Count words</button>
+      <pre id="out9"></pre>
+    </section>
+
+    <section class="card">
+      <span class="number">Q10</span>
+      <h2>Reverse a string</h2>
+      <label for="q10input">Enter text</label><input id="q10input" value="Hello" />
+      <button onclick="runQ10()">Reverse string</button>
+      <pre id="out10"></pre>
+    </section>
+
+    <section class="card">
+      <span class="number">Q11</span>
+      <h2>Calculate each student's average</h2>
+      <p>Find the average of the five subject marks for every student.</p>
+      <button onclick="runQ11()">Calculate averages</button>
+      <pre id="out11"></pre>
+      <p class="note"><strong>Note:</strong> The marks shown in the question add up to 321, so the average is 64.2 (not
+        44). The code calculates the mathematically correct average.</p>
+    </section>
+
+    <section class="code-note">
+      <h2>Important concepts used</h2>
+      <p><code>filter()</code> selects matching items; <code>map()</code> transforms items; <code>reduce()</code>
+        combines values; <code>splice()</code> changes an array; and string methods help process text.</p>
+    </section>
+  </main>
+  <footer>JavaScript Assignment 3</footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
