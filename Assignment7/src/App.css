@@ -1,0 +1,147 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5f9;
+    color: #222;
+}
+
+.app-container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+header {
+    text-align: center;
+    background: #182b49;
+    color: white;
+    padding: 30px 15px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #dce5f2;
+}
+
+.table-container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.table-heading h2 {
+    color: #182b49;
+}
+
+button {
+    padding: 10px 16px;
+    background: #e65c36;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #bd4325;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th {
+    background: #182b49;
+    color: white;
+    padding: 15px 10px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 15px 10px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+tbody tr:nth-child(even) {
+    background: #f5f7fa;
+}
+
+tbody tr:hover {
+    background: #eaf0f8;
+}
+
+.team-name {
+    font-weight: bold;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.points {
+    font-weight: bold;
+    color: #e65c36;
+}
+
+.message {
+    text-align: center;
+    padding: 30px;
+}
+
+.error-message {
+    color: #b42318;
+    text-align: center;
+    padding: 25px;
+}
+
+.error-message button {
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    color: #777;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    .app-container {
+        width: 96%;
+        margin: 15px auto;
+    }
+
+    .table-container {
+        padding: 12px;
+    }
+
+    .table-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
